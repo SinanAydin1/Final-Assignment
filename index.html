@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Music Player</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="page-container">
+        <header>
+            <h1 class="main-title">Music Player</h1>
+            <p class="tagline">Simple & Clean</p>
+        </header>
+        
+        <main class="content">
+            <div class="video-container">
+                <iframe width="560" height="315" src="https://www.youtube.com/embed/INBFgDVUUj0?si=X0ziQGcbpye5WVgQ" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+            </div>
+            
+            <div class="info-section">
+                <h2>Now Playing</h2>
+                <p>Relaxing Music</p>
+                <div class="animation-area">
+                    <div class="moving-dot"></div>
+                </div>
+            </div>
+            
+            <div class="control-buttons">
+                <button class="btn">Play</button>
+                <button class="btn">Pause</button>
+                <button class="btn">Stop</button>
+            </div>
+        </main>
+        
+        <footer>
+            <p>Enjoy your music</p>
+        </footer>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>
